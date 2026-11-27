@@ -1,0 +1,30 @@
+.homestay-theme {
+  --theme-primary: #789575;
+  --theme-accent: #E5E8CE;
+  --theme-bg: #FAFBF6;
+  --theme-surface: #E5E8CE;
+  --theme-border: rgba(120, 149, 117, 0.2);
+  background-color: var(--theme-bg);
+  color: #222c21;
+}
+
+.homestay-btn-primary {
+  background-color: #737F58;
+  color: #ffffff;
+  transition: all 0.2s ease-in-out;
+}
+.homestay-btn-primary:hover {
+  background-color: #5f6948;
+  transform: translateY(-1px);
+}
+
+.homestay-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(120, 149, 117, 0.2);
+  border-radius: 0.75rem;
+  transition: all 0.25s ease-in-out;
+}
+.homestay-card:hover {
+  border-color: #789575;
+  box-shadow: 0 10px 25px -5px rgba(120, 149, 117, 0.12);
+}

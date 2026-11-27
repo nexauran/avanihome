@@ -1,0 +1,37 @@
+export const HOMESTAY_CONFIG = {
+  name: 'Avani Home Stay',
+  tagline: 'Authentic Kerala Hospitality in the Serene Hills of Muzhakkunnu',
+  domain: 'avanihome.in',
+  location: {
+    village: 'Muzhakkunnu',
+    city: 'Kannur',
+    district: 'Kannur',
+    state: 'Kerala',
+    pincode: '670673',
+    addressLine1: 'Thekkeparappallil, Thalipoyil',
+    addressLine2: 'Muzhakkunnu - Edathotty Rd',
+    doorNo: '9, 110',
+    fullAddress: 'Avani Home Stay, 9, 110, Muzhakkunnu - Edathotty Rd, Thekkeparappallil, Thalipoyil, Muzhakkunnu, Kerala 670673',
+    googleMapsDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Avani+Home+Stay,+9,+110,+Muzhakkunnu+-+Edathotty+Rd,+Thekkeparappallil,+Thalipoyil,+Muzhakkunnu,+Kerala+670673',
+    landmark: 'Near historical Mridangasaileshwari Temple',
+    googleMapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.946114175782!2d75.7589255!3d11.9782542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba4313b5dc3e0a1%3A0x6b9d332619bf19d5!2sMuzhakkunnu%2C%20Kerala%20670673!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
+  },
+  contact: {
+    primaryPhone: '+91 9747410555',
+    secondaryPhone: '+91 9562410555',
+    email: 'aavanihomestay@gmail.com',
+    whatsappNumber: '919747410555',
+  },
+  social: {
+    facebook: 'https://facebook.com/avanihomestay',
+    instagram: 'https://instagram.com/avanihomestay',
+  },
+  amenities: [
+    { title: 'Air Conditioned Rooms', desc: 'Climate-controlled comfort in all master guest bedrooms.' },
+    { title: 'Home-Cooked Kerala Meals', desc: 'Fresh, traditional Malabar delicacies prepared with local farm ingredients.' },
+    { title: 'Badminton Court', desc: 'On-premise outdoor recreational court for lively morning and evening games.' },
+    { title: 'Spacious Common Hall', desc: 'Generous living lounge for family bonding, dining, and reading.' },
+    { title: 'High-Speed Wi-Fi', desc: 'Reliable wireless internet for remote work and entertainment.' },
+    { title: 'Total Privacy & Nature', desc: 'Surrounded by lush greenery, birdsong, and tranquil hill breezes.' },
+  ],
+};
